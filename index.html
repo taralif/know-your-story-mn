@@ -4,9 +4,9 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
 <title>Know Your Story — Twin Cities Jewish Teens · Register</title>
-<meta name="description" content="Your people. Your questions. Your space. A teen space to explore Jewish identity, learn about Israel, and build confidence for real-world conversations. Grades 8–12. Free pizza. Starts Dec 6."/>
-<meta property="og:title" content="Know Your Story — Your people. Your questions. Your space."/>
-<meta property="og:description" content="A teen space to explore Jewish identity, learn about Israel, and build confidence for real-world conversations. Grades 8–12 · Free pizza · Register for the series — starts Dec 6."/>
+<meta name="description" content="A fun teen space to hang out, explore Jewish identity, and build confidence for real-world conversations about our Jewish story. Grades 8–12. Free pizza. Next session: Plot Twist, Sun Feb 7."/>
+<meta property="og:title" content="Know Your Story — Twin Cities Jewish teens, grades 8–12"/>
+<meta property="og:description" content="A fun teen space to hang out, explore Jewish identity, and build confidence for real-world conversations about our Jewish story. Grades 8–12 · Free pizza · Next up: Plot Twist, Sun Feb 7."/>
 <meta property="og:url" content="https://knowyourstorymn.org/"/>
 <meta property="og:type" content="website"/>
 <meta property="og:image" content="https://knowyourstorymn.org/images/hero-teens-1600.jpg"/>
@@ -96,6 +96,32 @@ a.chip{color:inherit;text-decoration:none}a.chip:hover{border-color:var(--blue);
 .s-first{border-color:var(--blue)}
 .s-badge{display:inline-block;background:var(--blue);color:var(--paper);font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;padding:4px 8px;border-radius:2px;margin-left:8px;vertical-align:2px}
 
+/* NEXT SESSION */
+.next{max-width:560px;margin:0 auto;background:var(--card);border:1.5px solid var(--blue);border-radius:14px;padding:26px 22px 22px;text-align:center}
+.next-kicker{font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.next-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(34px,8vw,48px);line-height:0.95;margin-bottom:8px}
+.next-sub{font-size:16px;line-height:1.5;color:var(--muted);margin-bottom:18px}
+.next .btn{width:100%}
+.next-meta{margin-top:12px;font-size:13px;color:var(--muted);line-height:1.6}
+.hero-links{margin-top:18px;font-size:14px;color:var(--muted)}
+.hero-links a{color:var(--blue);font-weight:600;text-decoration:none}
+
+/* VIDEO */
+.video{text-align:center;padding-top:24px}
+.video-frame{position:relative;max-width:340px;margin:24px auto 0;border-radius:16px;overflow:hidden;background:#000;aspect-ratio:9/16}
+.video-frame video{display:block;width:100%;height:100%;object-fit:cover}
+.sound-btn{position:absolute;right:12px;bottom:12px;display:inline-flex;align-items:center;gap:6px;background:rgba(12,12,20,0.72);color:#fff;border:0;border-radius:100px;padding:9px 14px;font-family:inherit;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer}
+.sound-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.video-link{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;color:var(--blue);text-decoration:none}
+
+/* PARENTS */
+.parents-band{background:var(--dark2);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.parents-band p.body{font-size:17px;line-height:1.6;color:var(--muted);max-width:46ch;margin-bottom:24px}
+.soon{display:inline-block;background:#F5C842;color:#10203F;font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;padding:4px 9px;border-radius:2px;margin-bottom:14px}
+.s-done{opacity:0.55;pointer-events:none}
+.s-done::before{background:var(--muted)}
+.s-done .s-reg{background:transparent;color:var(--muted);border:1px solid var(--hair)}
+
 /* DEAL */
 .deal{background:var(--dark2);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
 .deal-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
@@ -140,6 +166,34 @@ footer a{color:var(--muted)}
   .deal-grid{grid-template-columns:repeat(3,1fr)}
   .sticky .wrap{max-width:960px;margin:0 auto;padding:0 6px}
 }
+
+/* SIMPLE LAYOUT */
+body{padding-bottom:0}
+.hero{padding:40px 0 56px}
+.hero-logo{width:min(170px,40vw);margin:0 auto 24px;display:block}
+.hero-logo.logo-dark{display:none}
+html[data-theme="dark"] .hero-logo.logo-dark{display:block}
+html[data-theme="dark"] .hero-logo.logo-light{display:none}
+.hero h1.blurb{font-size:clamp(34px,5.6vw,58px);line-height:1;max-width:22ch;margin:0 auto 22px}
+@media(min-width:760px){.hero h1.blurb{max-width:28ch;font-size:52px}}
+.hero h1{font-size:clamp(60px,13vw,120px);margin-bottom:20px}
+.hero-next{font-size:clamp(16px,4vw,19px);color:var(--muted);margin-bottom:28px;line-height:1.5}
+.hero-next b{color:var(--white);font-weight:600}
+.hero-note{margin-top:16px}
+.video{padding:8px 0 64px}
+.video-frame{margin-top:0}
+.slist{list-style:none;margin-top:24px;border-top:1px solid var(--hair)}
+.slist li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px solid var(--hair)}
+.slist .d{font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.slist .t{font-family:'Bebas Neue',sans-serif;font-size:32px;line-height:1}
+.slist a{flex:none;color:var(--blue);font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.slist .done{opacity:0.5}
+.slist .done span.tag{font-size:12px;color:var(--muted);flex:none}
+.friend-line{margin-top:28px;font-size:15px;color:var(--muted);line-height:1.6}
+.friend-line button{background:none;border:0;padding:0;font:inherit;font-weight:700;color:var(--blue);cursor:pointer}
+.parents-simple{text-align:center}
+.parents-simple p.body{font-size:17px;line-height:1.6;color:var(--muted);max-width:40ch;margin:0 auto 26px}
+.small-link{display:block;margin-top:16px;font-size:14px;font-weight:600;color:var(--blue);text-decoration:none}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
 <script>
@@ -159,56 +213,57 @@ document.documentElement.setAttribute('data-theme', t || ((window.matchMedia&&wi
         <svg class="sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 1.6v2.6M12 19.8v2.6M4.2 4.2l1.9 1.9M17.9 17.9l1.9 1.9M1.6 12h2.6M19.8 12h2.6M4.2 19.8l1.9-1.9M17.9 6.1l1.9-1.9"/></svg>
         <span class="theme-toggle-text"></span>
       </button>
-      <a class="nav-cta" href="https://luma.com/b67rvc66" target="_blank" rel="noopener">Register</a>
+      <a class="nav-cta" href="https://luma.com/1luqmy9b" target="_blank" rel="noopener">Register</a>
     </div>
   </div>
 </nav>
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-photo">
-    <img src="images/hero-teens-1600.jpg" srcset="images/hero-teens-800.jpg 800w, images/hero-teens-1600.jpg 1600w" sizes="100vw" alt="Five teens laughing together around a table outdoors" width="1600" height="393" fetchpriority="high"/>
-  </div>
   <div class="wrap">
-    <p class="hero-eyebrow">Know Your Story · New · Year One!</p>
-    <h1>Your people.<br/>Your questions.<br/><mark>Your space.</mark></h1>
-    <p class="hero-sub">A teen space to explore Jewish identity, learn about Israel, and build confidence <strong>for real-world</strong> conversations.</p>
-    <div class="chips">
-      <span class="chip">Free pizza 🍕</span>
-      <span class="chip">Grades 8–12</span>
-      <a class="chip" href="#share">Bring 2 friends. Get a $50 gift card.</a>
-      <a class="chip" href="teen-board.html">Teen Board leadership opportunities</a>
+    <p class="hero-eyebrow">Twin Cities Jewish teens · Grades 8–12</p>
+    <img class="hero-logo logo-light" src="images/kys-logo-light.png" alt="Know Your Story"/>
+    <img class="hero-logo logo-dark" src="images/kys-logo-dark.png" alt="Know Your Story"/>
+    <h1 class="blurb">A fun teen space to hang out, explore Jewish identity, and build confidence for real&#8209;world conversations about <mark>our Jewish story.</mark></h1>
+    <p class="hero-next">Next up: <b>Plot Twist</b> · Sun, Feb 7</p>
+    <a class="btn" href="https://luma.com/1luqmy9b" target="_blank" rel="noopener">Register for Feb 7 <span aria-hidden="true">&rarr;</span></a>
+    <p class="hero-note">1–3 PM · Barry Family Campus, St. Louis Park · Free pizza</p>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="video" id="watch">
+  <div class="wrap">
+    <div class="video-frame">
+      <video id="reel" src="video/kys-reel.mp4" poster="video/kys-reel-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Know Your Story session 1 highlight reel"></video>
+      <button class="sound-btn" id="sound-btn" type="button" aria-pressed="false">Tap for sound</button>
     </div>
-    <a class="btn" href="https://luma.com/b67rvc66" target="_blank" rel="noopener">Register for the series <span aria-hidden="true">&rarr;</span></a>
-    <p class="hero-note">Starts Sunday, Dec 6 · 12–2 PM · Barry Family Campus, St. Louis Park</p>
   </div>
 </section>
 
 <!-- SESSIONS -->
-<section id="sessions">
+<section id="sessions" style="padding-top:24px">
   <div class="wrap">
     <h2>Three Sundays.</h2>
-    <p style="font-size:16px;line-height:1.6;color:var(--muted);max-width:52ch">Each session builds on the last, and each has its own quick sign-up on Luma. All at Barry Family Campus, 4330 Cedar Lake Rd S, St. Louis Park.</p>
-    <div class="sessions">
-      <a class="session s-first" href="https://luma.com/b67rvc66" target="_blank" rel="noopener">
-        <div class="s-top"><p class="s-date">Session 1 · Sun, Dec 6 · 12–2 PM <span class="s-badge">Next up</span></p><span class="s-num">01</span></div>
-        <p class="s-title">Origin Story</p>
-        <p class="s-hook">Where does your family's story start? Trace it, and find where it connects to 3,000 years of Jewish history.</p>
-        <p class="s-reg">Register on Luma <span>&rarr;</span></p>
-      </a>
-      <a class="session" href="https://luma.com/1luqmy9b" target="_blank" rel="noopener">
-        <div class="s-top"><p class="s-date">Session 2 · Sun, Feb 7 · 1–3 PM</p><span class="s-num">02</span></div>
-        <p class="s-title">Timeline</p>
-        <p class="s-hook">The same lies about Jews keep coming back in new outfits. Learn where they came from so you can spot them now.</p>
-        <p class="s-reg">Register on Luma <span>&rarr;</span></p>
-      </a>
-      <a class="session" href="https://luma.com/npxsfqmr" target="_blank" rel="noopener">
-        <div class="s-top"><p class="s-date">Session 3 · Sun, Apr 18 · 1–3 PM</p><span class="s-num">03</span></div>
-        <p class="s-title">Group Chat</p>
-        <p class="s-hook">When a conversation about Israel blows up online or at school, know what's true, what isn't, and what you want to say.</p>
-        <p class="s-reg">Register on Luma <span>&rarr;</span></p>
-      </a>
-    </div>
+    <p style="font-size:16px;line-height:1.6;color:var(--muted);max-width:52ch">Each one builds on the last. Missed Dec 6? Jump in Feb 7.</p>
+    <ul class="slist">
+      <li class="done"><div><p class="d">Sun, Dec 6</p><p class="t">Origin Story</p></div><span class="tag">Done</span></li>
+      <li><div><p class="d">Sun, Feb 7 · 1–3 PM</p><p class="t">Plot Twist or Same Old Same Old?</p></div><a href="https://luma.com/1luqmy9b" target="_blank" rel="noopener">Register &rarr;</a></li>
+      <li><div><p class="d">Sun, Apr 18 · 1–3 PM</p><p class="t">Group Chat</p></div><a href="https://luma.com/npxsfqmr" target="_blank" rel="noopener">Register &rarr;</a></li>
+    </ul>
+    <p class="friend-line">Bring 2 friends, get a $50 gift card. <button id="copy-btn" type="button">Copy the link</button></p>
+    <p class="toast" id="toast" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- PARENTS -->
+<section class="parents-band parents-simple" id="parents">
+  <div class="wrap">
+    <span class="soon">Dates coming soon</span>
+    <h2>Parents, this one's for you.</h2>
+    <p class="body"><b style="color:var(--white)">What's Your Story?</b> is a virtual group for parents of Know Your Story teens, starting in the new year. Email us and we'll send dates as soon as they're set.</p>
+    <a class="btn" href="mailto:knowyourstorymn@gmail.com?subject=Parent%20group%20(What's%20Your%20Story)">Parents: get on the list</a>
+    <a class="small-link" href="about.html">About the program &rarr;</a>
   </div>
 </section>
 
@@ -222,20 +277,6 @@ document.documentElement.setAttribute('data-theme', t || ((window.matchMedia&&wi
 </section>
 -->
 
-<!-- BRING A FRIEND -->
-<section class="friends" id="share">
-  <div class="wrap">
-    <p class="label">Bring a friend</p>
-    <h2>Bring 2 friends.<br/>Get a $50 gift card.</h2>
-    <p class="body">Everything's more fun with friends. Send them this link!</p>
-    <div class="share-row">
-      <button class="btn" id="share-btn" type="button">Send them this link</button>
-      <button class="btn btn-ghost" id="copy-btn" type="button">Copy link</button>
-    </div>
-    <p class="toast" id="toast" role="status" aria-live="polite"></p>
-  </div>
-</section>
-
 <!-- FAQ -->
 <section class="faq">
   <div class="wrap">
@@ -243,7 +284,7 @@ document.documentElement.setAttribute('data-theme', t || ((window.matchMedia&&wi
     <h2>Real quick.</h2>
     <details>
       <summary>Do I need to come to all three?</summary>
-      <p>Yes, that's the plan! Each session builds on the last, so sign up for all three. If you have to miss one, still come to the others.</p>
+      <p>Yes, that's the plan! Each session builds on the last, so sign up for all three. If you have to miss one, still come to the others. Missed Dec 6? Start with Feb 7.</p>
     </details>
     <details>
       <summary>Do I need to know a lot already?</summary>
@@ -263,7 +304,7 @@ document.documentElement.setAttribute('data-theme', t || ((window.matchMedia&&wi
     </details>
     <details>
       <summary>What about my parents?</summary>
-      <p>We're running a parent group alongside the teen sessions. Send them <a href="about.html">the parent &amp; supporter page</a>.</p>
+      <p>We're starting a virtual parent group, What's Your Story, in the new year. Dates are coming soon. Have them <a href="#parents">get on the list</a>.</p>
     </details>
   </div>
 </section>
@@ -272,19 +313,12 @@ document.documentElement.setAttribute('data-theme', t || ((window.matchMedia&&wi
   <div class="wrap">
     <div>
       <a class="parents" href="about.html">Parents, educators &amp; supporters: this way &rarr;</a><br/>
-      <a href="mailto:knowyourstorymn@gmail.com">knowyourstorymn@gmail.com</a>
+      <a href="mailto:knowyourstorymn@gmail.com">knowyourstorymn@gmail.com</a><br/>
+      <a href="teen-board.html">Teen Board leadership opportunities</a>
     </div>
     <div>Fiscal Sponsor: TC Jewfolk · Curriculum Partner: StandWithUs<br/>© 2026 Know Your Story</div>
   </div>
 </footer>
-
-<!-- STICKY SIGN-UP -->
-<div class="sticky">
-  <div class="wrap">
-    <p class="sticky-text"><b>Starts Sun, Dec 6</b>12–2 PM · Free pizza</p>
-    <a class="btn" href="https://luma.com/b67rvc66" target="_blank" rel="noopener">Register &rarr;</a>
-  </div>
-</div>
 
 <script>
 (function(){
@@ -297,7 +331,7 @@ document.documentElement.setAttribute('data-theme', t || ((window.matchMedia&&wi
 })();
 (function(){
   var url='https://knowyourstorymn.org/';
-  var msg="Come to Know Your Story with me. It's a teen space for us, 3 Sundays, with free pizza. Starts Sun Dec 6:";
+  var msg="Come to Know Your Story with me. It's a teen space for us, free pizza. Next one is Sun Feb 7:";
   var toast=document.getElementById('toast');
   function say(t){toast.textContent=t;setTimeout(function(){toast.textContent='';},3000);}
   function copy(){
@@ -307,13 +341,30 @@ document.documentElement.setAttribute('data-theme', t || ((window.matchMedia&&wi
     }else{say(url);}
   }
   document.getElementById('copy-btn').addEventListener('click',copy);
-  document.getElementById('share-btn').addEventListener('click',function(){
+  var sb=document.getElementById('share-btn'); if(sb) sb.addEventListener('click',function(){
     if(navigator.share){
       navigator.share({title:'Know Your Story',text:msg,url:url}).catch(function(){});
     }else{
       copy();
     }
   });
+})();
+</script>
+<script>
+(function(){
+  var v=document.getElementById('reel'), b=document.getElementById('sound-btn');
+  if(!v||!b) return;
+  b.addEventListener('click',function(){
+    v.muted=!v.muted;
+    if(!v.muted){v.currentTime=0;v.play();}
+    b.textContent=v.muted?'Tap for sound':'Mute';
+    b.setAttribute('aria-pressed',String(!v.muted));
+  });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});}else{v.pause();}
+    });},{threshold:0.25}).observe(v);
+  }
 })();
 </script>
 </body>
